@@ -1,7 +1,7 @@
 ﻿
 Microsoft Visual Studio Solution File, Format Version 12.00
 # Visual Studio Version 17
-VisualStudioVersion = 17.5.002.0
+VisualStudioVersion = 17.5.2.0
 MinimumVisualStudioVersion = 10.0.40219.1
 Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "week01", "week01", "{7D98D489-4D78-4660-B2EC-D9514D3AF13D}"
 EndProject
@@ -51,7 +51,7 @@ Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "week04", "week04", "{DF9100
 EndProject
 Project("{9A19103F-16F7-4668-BE54-9A1E7A4F7556}") = "YouTubeVideos", "week04\YouTubeVideos\YouTubeVideos.csproj", "{A6709D86-1F90-495D-8153-747314A4A638}"
 EndProject
-Project("{9A19103F-16F7-4668-BE54-9A1E7A4F7556}") = "OnlineOrdering", "week04\OnlineOrdering\OnlineOrdering.csproj", "{E1B72617-DE50-4DD7-900B-8C51A2CE59DC}"
+Project("{9A19103F-16F7-4668-BE54-9A1E7A4F7556}") = "OnlineOrdering", "week04\OnlineOrdering\obj\OnlineOrdering.csproj", "{E1B72617-DE50-4DD7-900B-8C51A2CE59DC}"
 EndProject
 Global
 	GlobalSection(SolutionConfigurationPlatforms) = preSolution
